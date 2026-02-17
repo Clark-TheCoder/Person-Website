@@ -1,0 +1,18 @@
+section {
+  padding: 30px;
+  margin: 0px;
+  width: 100%;
+  min-height: fit-content;
+}
+
+section:nth-child(even) {
+  background: #4b4514;
+}
+
+section:nth-of-type(even) h1 {
+  color: #bdaa00;
+}
+
+section:nth-of-type(even) h3 {
+  color: #bdaa00;
+}

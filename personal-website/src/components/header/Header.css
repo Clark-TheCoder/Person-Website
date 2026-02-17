@@ -1,0 +1,17 @@
+.headerDiv {
+  padding: 30px 0px;
+}
+
+h1 {
+  color: #700c0c;
+  font-family: "Pinyon Script";
+  font-size: 80px;
+}
+
+h3 {
+  color: #700c0c;
+  font-family: "Cormorant Garamond";
+  letter-spacing: 2px;
+  font-weight: 100;
+  text-transform: uppercase;
+}
