@@ -2,12 +2,16 @@ import Section from "./components/section/Section";
 import "./App.css";
 import Skills from "./components/skills/Skills";
 import FeaturedProjects from "./components/featuredProjects/FeaturedProjects";
+import Hero from "./components/hero/Hero";
+import Nav from "./components/nav/Nav";
+import projects from "./data/projects";
 
 function App() {
   return (
     <>
+      <Nav></Nav>
       <main className="mainPage">
-        <Section headerTitle="About" subSectionText="Get to know me"></Section>
+        <Hero></Hero>
         <Section
           headerTitle="Skills"
           subSectionText="Passionate about JavaScript and Web Development"
@@ -18,7 +22,7 @@ function App() {
           headerTitle="Feauted Projects"
           subSectionText="All projects can be found on my GitHub"
         >
-          <FeaturedProjects />
+          <FeaturedProjects projects={projects} />
         </Section>
         <Section
           headerTitle="Experience"

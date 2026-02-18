@@ -1,6 +1,5 @@
 import "./FeaturedProjects.css";
-import projects from "../../data/projects";
-function FeaturedProjects() {
+function FeaturedProjects({ projects }) {
   function createProjectDivs(projects) {
     return projects.map((el) => (
       <>
