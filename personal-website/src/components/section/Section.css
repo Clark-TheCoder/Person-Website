@@ -9,10 +9,10 @@ section:nth-child(even) {
   background: #4b4514;
 }
 
-section:nth-of-type(even) h1 {
+section:nth-of-type(odd) h1 {
   color: #bdaa00;
 }
 
-section:nth-of-type(even) h3 {
+section:nth-of-type(odd) h3 {
   color: #bdaa00;
 }

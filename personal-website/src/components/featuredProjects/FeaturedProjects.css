@@ -14,7 +14,7 @@
 }
 
 .headerDiv h2 {
-  color: antiquewhite;
+  color: #faebd7;
   font-family: "Pinyon Script";
   letter-spacing: 3px;
   font-size: 60px;
@@ -72,7 +72,7 @@
 .buttonDiv a {
   text-decoration: none;
   color: #700c0c;
-  background-color: antiquewhite;
+  background-color: #faead6;
   padding: 10px;
   border-radius: 10px;
   font-family: "Be Vietnam Pro";
@@ -94,11 +94,30 @@
   padding-bottom: 10px;
 }
 
-ul li {
-  list-style: disc;
+.featuredList {
+  list-style: none;
+  padding-left: 0;
+}
+
+.featuredList li {
+  padding-bottom: 8px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  list-style: none;
   color: antiquewhite;
   font-family: "Cormorant Garamond";
   font-weight: 200;
+}
+
+.featuredList li::before {
+  content: "";
+  width: 30px;
+  height: 20px;
+  background-image: url("/src/assets/images/icons/white.png");
+  background-size: contain;
+  background-repeat: no-repeat;
+  flex-shrink: 0;
 }
 
 @media screen and (max-width: 650px) {

@@ -15,7 +15,7 @@ function FeaturedProjects({ projects }) {
             <div className="contentDiv">
               <div className="list">
                 <h3>Highlights</h3>
-                <ul>
+                <ul className="featuredList">
                   {el.highlights.map((el) => {
                     return <li>{el}</li>;
                   })}
@@ -23,7 +23,7 @@ function FeaturedProjects({ projects }) {
               </div>
               <div className="list">
                 <h3>Stack</h3>
-                <ul>
+                <ul className="featuredList">
                   {el.stack.map((el) => {
                     return <li>{el}</li>;
                   })}

@@ -1,0 +1,123 @@
+.experienceParentDiv {
+  width: inherit;
+  min-height: fit-content;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+
+.experienceDiv {
+  color: #bdaa00;
+  border: 1px solid #bdaa00;
+  height: fit-content;
+  width: 70%;
+  border-radius: 40px;
+  padding: 20px;
+  font-family: "Be Vietnam Pro";
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  font-weight: 300;
+  transition: background-color 0.3s ease;
+  display: flex;
+  gap: 10px;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+}
+
+.experienceCard {
+  width: 100%;
+  background-color: #2b280c;
+  padding: 20px;
+  border-radius: 24px;
+}
+
+.experienceTitleDiv {
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.title {
+  font-family: "Be Vietnam Pro";
+  letter-spacing: 3px;
+  font-weight: 300;
+}
+.years {
+  font-family: "Be Vietnam Pro";
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  font-weight: 300;
+}
+
+.organization {
+  font-family: "Be Vietnam Pro";
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  font-weight: 600;
+  font-size: 12px;
+  padding-bottom: 10px;
+}
+
+.description {
+  text-align: justify;
+  color: antiquewhite;
+  font-family: "Cormorant Garamond";
+  font-family: "Be Vietnam Pro";
+  letter-spacing: 2px;
+  font-weight: 300;
+  font-size: 12px;
+  text-transform: uppercase;
+  padding: 10px;
+}
+
+.kudosDiv {
+  width: 100%;
+  min-height: fit-content;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  padding: 80px 0px;
+}
+
+.kudo {
+  width: 300px;
+  padding: 20px;
+  border-radius: 30px 15px;
+  background-color: #d8bf9f;
+}
+
+.quotationMark {
+  height: 50px;
+  width: auto;
+  transform: scaleX(-1);
+}
+
+.quote {
+  font-family: "Be Vietnam Pro";
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  font-weight: 800;
+  font-size: 15px;
+  padding-bottom: 14px;
+  color: #2b280c;
+}
+.hyphen {
+  height: 20px;
+}
+.author {
+  font-family: "Pinyon Script";
+  letter-spacing: 3px;
+  font-size: 30px;
+  font-weight: 700;
+  color: #700c0c;
+  text-align: right;
+}

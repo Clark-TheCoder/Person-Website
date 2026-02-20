@@ -1,9 +1,9 @@
 import Header from "../header/Header";
 import "./Section.css";
 
-function Section({ headerTitle, subSectionText, children }) {
+function Section({ id, headerTitle, subSectionText, children }) {
   return (
-    <section>
+    <section id={id}>
       <Header
         headerTitle={headerTitle}
         subSectionText={subSectionText}

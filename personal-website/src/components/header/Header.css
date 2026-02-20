@@ -2,13 +2,13 @@
   padding: 30px 0px;
 }
 
-h1 {
+.sectionTitle {
   color: #700c0c;
   font-family: "Pinyon Script";
   font-size: 80px;
 }
 
-h3 {
+.sectionSubTitle {
   color: #700c0c;
   font-family: "Cormorant Garamond";
   letter-spacing: 2px;

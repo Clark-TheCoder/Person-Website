@@ -1,0 +1,58 @@
+nav {
+  height: 60px;
+  width: 100%;
+  background-color: #2b1a12;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+  padding: 0px 20px;
+}
+
+.iconDiv {
+  height: 100%;
+}
+
+.iconDiv img {
+  height: 100%;
+  width: auto;
+}
+
+.navList {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  gap: 15px;
+}
+
+.navList li {
+  color: #bdaa00;
+}
+
+.navList li a {
+  font-family: "Be Vietnam Pro";
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  font-weight: 300;
+  text-decoration: none;
+  color: inherit;
+}
+
+.navMenu {
+  height: 40px;
+  width: auto;
+  display: none;
+}
+
+@media screen and (max-width: 670px) {
+  .navList li {
+    display: none;
+  }
+  .navMenu {
+    display: block;
+  }
+}

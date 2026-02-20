@@ -5,6 +5,9 @@ import FeaturedProjects from "./components/featuredProjects/FeaturedProjects";
 import Hero from "./components/hero/Hero";
 import Nav from "./components/nav/Nav";
 import projects from "./data/projects";
+import skills from "./data/skills";
+import Experience from "./components/experience/experience";
+import { education, jobs, kudos } from "./data/experience";
 
 function App() {
   return (
@@ -13,22 +16,32 @@ function App() {
       <main className="mainPage">
         <Hero></Hero>
         <Section
+          id="skills"
           headerTitle="Skills"
           subSectionText="Passionate about JavaScript and Web Development"
         >
-          <Skills />
+          <Skills skills={skills} />
         </Section>
         <Section
+          id="projects"
           headerTitle="Feauted Projects"
           subSectionText="All projects can be found on my GitHub"
         >
           <FeaturedProjects projects={projects} />
         </Section>
         <Section
+          id="experience"
           headerTitle="Experience"
           subSectionText="Work that I'm proud of"
-        ></Section>
+        >
+          <Experience
+            education={education}
+            jobs={jobs}
+            kudos={kudos}
+          ></Experience>
+        </Section>
         <Section
+          id="contact"
           headerTitle="Contact Me"
           subSectionText="I look forward to hearing from you"
         ></Section>

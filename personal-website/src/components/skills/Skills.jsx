@@ -1,15 +1,5 @@
 import "./Skills.css";
-function Skills() {
-  let skills = [
-    "JavaScript",
-    "React",
-    "HTML",
-    "CSS",
-    "Node.js",
-    "Express",
-    "SQL",
-  ];
-
+function Skills({ skills }) {
   function displaySkills(skills) {
     return skills.map((skill) => {
       return (
