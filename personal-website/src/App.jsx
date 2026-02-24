@@ -6,6 +6,7 @@ import Hero from "./components/hero/Hero";
 import Nav from "./components/nav/Nav";
 import projects from "./data/projects";
 import skills from "./data/skills";
+import Contact from "./components/contact/Contact";
 import Experience from "./components/experience/experience";
 import { education, jobs, kudos } from "./data/experience";
 
@@ -44,7 +45,9 @@ function App() {
           id="contact"
           headerTitle="Contact Me"
           subSectionText="I look forward to hearing from you"
-        ></Section>
+        >
+          <Contact></Contact>
+        </Section>
       </main>
     </>
   );
