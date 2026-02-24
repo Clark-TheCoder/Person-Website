@@ -5,6 +5,17 @@ section {
   min-height: fit-content;
 }
 
+.section {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: opacity 0.6s ease, transform 0.6s ease;
+}
+
+.section.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
 section:nth-child(even) {
   background: #4b4514;
 }
