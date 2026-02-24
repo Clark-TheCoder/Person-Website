@@ -42,7 +42,7 @@ let kudos = [
   {
     author: "Manager",
     quote:
-      "Since joining, Emma has consistently demonstrated great insight and leadership qualities. She also recently volunteered to lead a team-building activity that was a resounding success. Emma is a fantastic example of a team player and a rising leader.",
+      "Since joining, Emma has consistently demonstrated great insight and leadership qualities. She also recently volunteered to lead a team-building activity that was a resounding success.",
   },
   {
     author: "Colleague",
@@ -50,9 +50,13 @@ let kudos = [
       "Emma has made my transition into the team easy and fun! She has made me feel so welcome and validated, and has gone above and beyond to help me learn the job! She's made a scary transition fun!",
   },
   {
+    author: "Manager",
+    quote: "Emma is a fantastic example of a team player and a rising leader.",
+  },
+  {
     author: "Team Lead",
     quote:
-      "Thank you, Emma, for being such a steady and impactful force on our team! You approach every task with incredible dedication and skill, and your willingness to take on the hundreds of line items in the build was nothing short of remarkable.",
+      "Emma is an impactful force on our team! She approaches every task with incredible dedication, and her willingness to take on the hundreds of line items in the build was nothing short of remarkable.",
   },
 ];
 
