@@ -11,22 +11,25 @@
 
 .headerDiv {
   padding-bottom: 50px;
+  min-width: 0;
 }
 
 .headerDiv h2 {
   color: #faebd7;
   font-family: "Pinyon Script";
   letter-spacing: 3px;
-  font-size: 60px;
   font-weight: 300;
+  margin: 0;
+  font-size: clamp(28px, 5vw, 60px);
 }
 
 .headerDiv h4 {
-  color: antiquewhite;
+  color: #e4dac4;
   font-family: "Cormorant Garamond";
   letter-spacing: 2px;
   font-weight: 100;
   text-transform: uppercase;
+  font-size: clamp(20px, 1.2vw, 40px);
 }
 
 .contentContainer {
@@ -86,7 +89,7 @@
 }
 
 .list h3 {
-  color: antiquewhite;
+  color: #e4dac4;
   font-family: "Be Vietnam Pro";
   text-transform: uppercase;
   letter-spacing: 3px;
@@ -105,7 +108,7 @@
   align-items: center;
   gap: 8px;
   list-style: none;
-  color: antiquewhite;
+  color: #e4dac4;
   font-family: "Cormorant Garamond";
   font-weight: 200;
 }
