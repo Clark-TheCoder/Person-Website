@@ -19,12 +19,19 @@
   text-transform: uppercase;
   letter-spacing: 3px;
   font-weight: 300;
-  transition: background-color 0.3s ease;
   display: flex;
   gap: 10px;
   flex-direction: column;
   align-items: flex-start;
   justify-content: center;
+  transition: background-color, scale 0.3s ease;
+}
+
+.experienceDiv:hover {
+  scale: 1.03;
+  box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.24);
+  color: #4b4514;
+  background-color: #bdaa00;
 }
 
 .experienceCard {
@@ -93,6 +100,12 @@
   padding: 20px;
   border-radius: 30px 15px;
   background-color: #d8bf9f;
+  transition: scale 0.3s ease;
+}
+
+.kudo:hover {
+  scale: 1.1;
+  box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.782);
 }
 
 .quotationMark {

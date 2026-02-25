@@ -14,7 +14,7 @@ function Section({ id, headerTitle, subSectionText, children }) {
           observer.unobserve(entry.target); // stop watching (performance)
         }
       },
-      { threshold: 0.25 }
+      { threshold: 0.1 }
     );
 
     observer.observe(sectionRef.current);

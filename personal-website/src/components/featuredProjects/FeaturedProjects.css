@@ -7,6 +7,7 @@
   border: 2px solid #700c0c;
   background-color: #700c0c;
   margin: 20px 0px;
+  transition: scale 0.3s ease;
 }
 
 .headerDiv {
@@ -57,9 +58,15 @@
   opacity: 0.5;
   transition: opacity 0.3s ease;
 }
-.imageContainer img:hover {
+.projectDiv:hover .imageContainer img {
   opacity: 1;
 }
+
+.projectDiv:hover {
+  scale: 1.02;
+  box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.24);
+}
+
 .contentDiv {
   display: flex;
   flex-direction: row;

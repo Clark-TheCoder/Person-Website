@@ -27,6 +27,11 @@ input {
   letter-spacing: 2px;
   font-weight: 500;
   border: none;
+  transition: scale 0.3s ease;
+}
+
+.contactSendButton:hover {
+  scale: 1.1;
 }
 
 input,
